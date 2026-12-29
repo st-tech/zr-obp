@@ -177,7 +177,7 @@ if __name__ == "__main__":
         context=bandit_feedback_test["context"],
     )
 
-    # evaluate learners' performances using ground-truth polocy values
+    # evaluate learners' performances using ground-truth policy values
     random_policy_value = dataset.calc_ground_truth_policy_value(
         expected_reward=bandit_feedback_test["expected_reward"],
         action_dist=random_action_dist,

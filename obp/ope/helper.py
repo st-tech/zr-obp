@@ -28,7 +28,7 @@ def estimate_bias_in_ope(
         Importance weight for each data in logged bandit data, i.e., :math:`w(x,a)=\\pi_e(a|x)/ \\pi_b(a|x)`.
 
     iw_hat: array-like, shape (n_rounds,)
-        Importance weight (IW) modified by a hyparpareter. How IW is modified depends on the estimator as follows.
+        Importance weight (IW) modified by a hyperparameter. How IW is modified depends on the estimator as follows.
             - clipping: :math:`\\hat{w}(x,a) := \\min \\{ \\lambda, w(x,a) \\}`
             - switching: :math:`\\hat{w}(x,a) := w(x,a) \\cdot \\mathbb{I} \\{ w(x,a) < \\lambda \\}`
             - shrinkage: :math:`\\hat{w}(x,a) := (\\lambda w(x,a)) / (\\lambda + w^2(x,a))`
@@ -75,7 +75,7 @@ def estimate_high_probability_upper_bound_bias(
         Importance weight for each data in logged bandit data, i.e., :math:`w(x,a)=\\pi_e(a|x)/ \\pi_b(a|x)`.
 
     iw_hat: array-like, shape (n_rounds,)
-        Importance weight (IW) modified by a hyparpareter. How IW is modified depends on the estimator as follows.
+        Importance weight (IW) modified by a hyperparameter. How IW is modified depends on the estimator as follows.
             - clipping: :math:`\\hat{w}(x,a) := \\min \\{ \\lambda, w(x,a) \\}`
             - switching: :math:`\\hat{w}(x,a) := w(x,a) \\cdot \\mathbb{I} \\{ w(x,a) < \\lambda \\}`
             - shrinkage: :math:`\\hat{w}(x,a) := (\\lambda w(x,a)) / (\\lambda + w^2(x,a))`

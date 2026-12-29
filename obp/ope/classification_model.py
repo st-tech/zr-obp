@@ -31,7 +31,7 @@ class ImportanceWeightEstimator(BaseEstimator):
         Number of actions.
 
     len_list: int, default=1
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, 3 should be set.
 
     action_context: array-like, shape (n_actions, dim_action_context), default=None
@@ -359,7 +359,7 @@ class ImportanceWeightEstimator(BaseEstimator):
 
         Note
         -----
-        Please override this method if you want to use another feature enginnering
+        Please override this method if you want to use another feature engineering
         for training the classification model.
 
         Parameters
@@ -407,7 +407,7 @@ class PropensityScoreEstimator(BaseEstimator):
         Number of actions.
 
     len_list: int, default=1
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, 3 should be set.
 
     calibration_cv: int, default=2

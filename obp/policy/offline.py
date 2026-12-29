@@ -43,7 +43,7 @@ class IPWLearner(BaseOfflinePolicyLearner):
         Number of actions.
 
     len_list: int, default=1
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, 3 should be set.
 
     base_classifier: ClassifierMixin
@@ -357,7 +357,7 @@ class QLearner(BaseOfflinePolicyLearner):
         Number of actions.
 
     len_list: int, default=1
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, 3 should be set.
 
     base_model: BaseEstimator
@@ -623,7 +623,7 @@ class NNPolicyLearner(BaseOfflinePolicyLearner):
         Number of actions.
 
     len_list: int, default=1
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, 3 should be set.
 
     dim_context: int
@@ -638,7 +638,7 @@ class NNPolicyLearner(BaseOfflinePolicyLearner):
             - Doubly Robust
             - Self-Normalized Inverse Probability Weighting
             - Inverse Probability Weighting with Optimistic Shrinkage
-            - Inverse Probability Weighting with Sungaussian Weight
+            - Inverse Probability Weighting with Subgaussian Weight
         , respectively.
 
     lambda_: float, default=np.inf
@@ -647,10 +647,10 @@ class NNPolicyLearner(BaseOfflinePolicyLearner):
         Otherwise, `lambda_` is used to modify or shrinkage the importance weight.
 
     policy_reg_param: float, default=0.0
-        A hypeparameter to control the policy regularization. :math:`\\lambda_{pol}`.
+        A hyperparameter to control the policy regularization. :math:`\\lambda_{pol}`.
 
     var_reg_param: float, default=0.0
-        A hypeparameter to control the variance regularization. :math:`\\lambda_{var}`.
+        A hyperparameter to control the variance regularization. :math:`\\lambda_{var}`.
 
     hidden_layer_size: Tuple[int, ...], default = (100,)
         The i-th element specifies the size of the i-th layer.

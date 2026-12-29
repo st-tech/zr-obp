@@ -316,7 +316,7 @@ class SlateRegressionModel(BaseEstimator):
 
         Note
         -----
-        Please override this method if you want to use another feature enginnering
+        Please override this method if you want to use another feature engineering
         for training the regression model.
 
         Parameters
