@@ -99,7 +99,7 @@ For any question about the paper, data, and pipeline, feel free to contact: sait
 Contribution
 ~~~~~~~~~~~~~~
 Any contributions to the Open Bandit Pipeline are more than welcome!
-Please refer to `CONTRIBUTING.md <https://github.com/st-tech/zr-obp/blob/master/CONTRIBUTING.md>`_ for general guidelines how to contribute to the project.
+Please refer to `CONTRIBUTING.md <https://github.com/st-tech/zr-obp/blob/master/CONTRIBUTING.md>`_ for general guidelines on how to contribute to the project.
 
 
 Table of Contents

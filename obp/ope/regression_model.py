@@ -33,7 +33,7 @@ class RegressionModel(BaseEstimator):
         Number of actions.
 
     len_list: int, default=1
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, 3 should be set.
 
     action_context: array-like, shape (n_actions, dim_action_context), default=None
@@ -243,7 +243,7 @@ class RegressionModel(BaseEstimator):
         pscore: array-like, shape (n_rounds,), default=None
             Action choice probabilities (propensity score) of a behavior policy
             in the training set of logged bandit data.
-            If None, the the behavior policy is assumed to be uniform random.
+            If None, the behavior policy is assumed to be uniform random.
 
         position: array-like, shape (n_rounds,), default=None
             Indices to differentiate positions in a recommendation interface where the actions are presented.
@@ -340,7 +340,7 @@ class RegressionModel(BaseEstimator):
 
         Note
         -----
-        Please override this method if you want to use another feature enginnering
+        Please override this method if you want to use another feature engineering
         for training the regression model.
 
         Parameters

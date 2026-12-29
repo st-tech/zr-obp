@@ -87,7 +87,7 @@ if __name__ == "__main__":
         "--alpha_b",
         type=float,
         default=0.8,
-        help="the ratio of a uniform random policy when constructing an behavior policy.",
+        help="the ratio of a uniform random policy when constructing a behavior policy.",
     )
     parser.add_argument(
         "--base_model_for_evaluation_policy",

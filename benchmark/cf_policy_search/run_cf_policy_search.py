@@ -45,7 +45,7 @@ if __name__ == "__main__":
         type=str,
         choices=["logistic_regression", "lightgbm", "random_forest"],
         required=True,
-        help="base model for a evaluation policy to be evaluated",
+        help="base model for an evaluation policy to be evaluated",
     )
     parser.add_argument(
         "--behavior_policy",

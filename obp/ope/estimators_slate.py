@@ -43,7 +43,7 @@ class BaseSlateInverseProbabilityWeighting(BaseSlateOffPolicyEstimator):
     """Base Class of Inverse Probability Weighting Estimators for the slate contextual bandit setting.
 
     len_list: int (> 1)
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, `len_list=3`.
 
     """
@@ -911,7 +911,7 @@ class BaseSlateSelfNormalizedInverseProbabilityWeighting(
     """Base Class of Self-Normalized Inverse Probability Weighting Estimators for the slate contextual bandit setting.
 
     len_list: int (> 1)
-        Length of a list of actions in a recommendation/ranking inferface, slate size.
+        Length of a list of actions in a recommendation/ranking interface, slate size.
         When Open Bandit Dataset is used, `len_list=3`.
 
     """
